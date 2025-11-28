@@ -1,0 +1,15 @@
+1.Options for Testing Without Real Login:-
+Test Account / Dummy User
+Create a test account in your backend.
+Login on a device/emulator to send token.
+Safe for testing without touching real users.
+
+3.Send Directly from Firebase Console
+Copy the FCM token from Logcat(debugging).
+Go to Firebase Console → Cloud Messaging → Send Test Message → Device Token.
+Verify notification delivery on device.
+
+3.Mock Backend
+Use Postman to call your backend endpoint that saves tokens.
+Provide a dummy userId or auth token.
+This helps test server logic without logging in through the app.
